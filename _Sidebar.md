@@ -1,5 +1,4 @@
 <ul>
-<li><a href="https://github.com/pragma-/pbot#installation--quick-start">Installation / Quick Start</a></li>
 <li><a href="https://github.com/pragma-/pbot#features">Features</a>
 <ul>
 <li><a href="https://github.com/pragma-/pbot#commands">Commands</a></li>
