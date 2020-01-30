@@ -1,4 +1,6 @@
-</a>Table of Contents</h2>
+<div id="readme" class="Box-body readme blob js-code-block-container">
+    <article class="markdown-body entry-content p-3 p-md-6" itemprop="text"><h1><a id="user-content-pbot-documentation" class="anchor" aria-hidden="true" href="#pbot-documentation"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>PBot Documentation</h1>
+<h2><a id="user-content-table-of-contents" class="anchor" aria-hidden="true" href="#table-of-contents"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Table of Contents</h2>
 
 <ul>
 <li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#quickstart">QuickStart</a>
@@ -7,53 +9,74 @@
 <ul>
 <li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#installing-perl">Installing Perl</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#installing-cpan-modules">Installing CPAN modules</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#installing-pbot">Installing PBot</a>
-<ul>
-<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#git-recommended">git (recommended)</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#download-zip-archive">Download zip archive</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#installing-pbot">Installing PBot</a></li>
 </ul>
 </li>
-</ul>
-</li>
-<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#first-time-configuration">First-time Configuration</a>
+<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#initial-setup">Initial Setup</a>
 <ul>
 <li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#clone-data-directory">Clone data-directory</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#quick-start-command">Quick-start command</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#edit-registry">Edit Registry</a>
-<ul>
-<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#recommended-settings-for-irc-networks">Recommended settings for IRC Networks</a>
-<ul>
-<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#freenode">Freenode</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#ircnet">IRCnet</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#other-networks">Other networks</a></li>
-</ul>
-</li>
-</ul>
-</li>
+<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#configuration">Configuration</a></li>
 </ul>
 </li>
 <li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#starting-pbot">Starting PBot</a>
 <ul>
-<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#usage">Usage</a>
-<ul>
-<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#overriding-directories">Overriding directories</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#overriding-registry">Overriding registry</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#usage">Usage</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#first-time-start-up">First-time start-up</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#regular-start-up">Regular start-up</a></li>
 </ul>
 </li>
-</ul>
-</li>
-<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#additional-configuration">Additional Configuration</a>
+<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#additional-configuration">Additional configuration</a>
 <ul>
-<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#adding-channels">Adding Channels</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#adding-admins">Adding Admins</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#loading-plugins">Loading Plugins</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#creating-your-bot-owner-admin-account">Creating your bot owner admin account</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#adding-other-users-and-admins">Adding other users and admins</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#adding-channels">Adding channels</a></li>
 </ul>
 </li>
 <li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#further-reading">Further Reading</a>
 <ul>
 <li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#commands">Commands</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#factoids">Factoids</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#plugins">Plugins</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/QuickStart.md#modules">Modules</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+
+<ul>
+<li><a href="/pragma-/pbot/blob/master/doc/Commands.md#commands">Commands</a>
+<ul>
+<li><a href="/pragma-/pbot/blob/master/doc/Commands.md#command-interpreter">Command interpreter</a>
+<ul>
+<li><a href="/pragma-/pbot/blob/master/doc/Commands.md#piping">Piping</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/Commands.md#substitution">Substitution</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/Commands.md#chaining">Chaining</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/Commands.md#variables">Variables</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/Commands.md#inline-invocation">Inline invocation</a></li>
+</ul>
+</li>
+<li><a href="/pragma-/pbot/blob/master/doc/Commands.md#types-of-commands">Types of commands</a>
+<ul>
+<li><a href="/pragma-/pbot/blob/master/doc/Commands.md#built-in-commands">Built-in commands</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/Commands.md#factoids">Factoids</a></li>
+</ul>
+</li>
+<li><a href="/pragma-/pbot/blob/master/doc/Commands.md#commands-documented-here">Commands documented here</a>
+<ul>
+<li><a href="/pragma-/pbot/blob/master/doc/Commands.md#version">version</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/Commands.md#help">help</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/Commands.md#uptime">uptime</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/Commands.md#my">my</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/Commands.md#date">date</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/Commands.md#weather">weather</a></li>
+</ul>
+</li>
+<li><a href="/pragma-/pbot/blob/master/doc/Commands.md#commands-documented-elsewhere">Commands documented elsewhere</a>
+<ul>
+<li><a href="/pragma-/pbot/blob/master/doc/Commands.md#administrative-commands">Administrative commands</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/Commands.md#factoid-commands">Factoid commands</a></li>
 </ul>
 </li>
 </ul>
@@ -70,21 +93,13 @@
 <li><a href="/pragma-/pbot/blob/master/doc/Admin.md#logout">logout</a></li>
 </ul>
 </li>
-<li><a href="/pragma-/pbot/blob/master/doc/Admin.md#admin-management-commands">Admin management commands</a>
+<li><a href="/pragma-/pbot/blob/master/doc/Admin.md#user-management-commands">User management commands</a>
 <ul>
-<li><a href="/pragma-/pbot/blob/master/doc/Admin.md#adminadd">adminadd</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Admin.md#adminrem">adminrem</a>
-<ul>
-<li><a href="/pragma-/pbot/blob/master/doc/Admin.md#admin-levels">Admin levels</a></li>
-</ul>
-</li>
-<li><a href="/pragma-/pbot/blob/master/doc/Admin.md#adminset">adminset</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Admin.md#adminunset">adminunset</a>
-<ul>
-<li><a href="/pragma-/pbot/blob/master/doc/Admin.md#admin-metadata-list">Admin metadata list</a></li>
-</ul>
-</li>
-<li><a href="/pragma-/pbot/blob/master/doc/Admin.md#listing-admins">Listing admins</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/Admin.md#useradd">useradd</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/Admin.md#userdel">userdel</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/Admin.md#userset">userset</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/Admin.md#userunset">userunset</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/Admin.md#listing-users">Listing users</a></li>
 </ul>
 </li>
 <li><a href="/pragma-/pbot/blob/master/doc/Admin.md#channel-management-commands">Channel management commands</a>
@@ -95,11 +110,7 @@
 <li><a href="/pragma-/pbot/blob/master/doc/Admin.md#chanrem">chanrem</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Admin.md#chanset">chanset</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Admin.md#chanunset">chanunset</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Admin.md#chanlist">chanlist</a>
-<ul>
-<li><a href="/pragma-/pbot/blob/master/doc/Admin.md#channel-metadata-list">Channel metadata list</a></li>
-</ul>
-</li>
+<li><a href="/pragma-/pbot/blob/master/doc/Admin.md#chanlist">chanlist</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Admin.md#ignore">ignore</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Admin.md#unignore">unignore</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Admin.md#whitelist">whitelist</a></li>
@@ -119,6 +130,7 @@
 <ul>
 <li><a href="/pragma-/pbot/blob/master/doc/Admin.md#load">load</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Admin.md#unload">unload</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/Admin.md#listing-modules">Listing modules</a></li>
 </ul>
 </li>
 <li><a href="/pragma-/pbot/blob/master/doc/Admin.md#plugin-management-commands">Plugin management commands</a>
@@ -127,6 +139,13 @@
 <li><a href="/pragma-/pbot/blob/master/doc/Admin.md#unplug">unplug</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Admin.md#replug">replug</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Admin.md#pluglist">pluglist</a></li>
+</ul>
+</li>
+<li><a href="/pragma-/pbot/blob/master/doc/Admin.md#command-metadata-commands">Command metadata commands</a>
+<ul>
+<li><a href="/pragma-/pbot/blob/master/doc/Admin.md#cmdset">cmdset</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/Admin.md#cmdunset">cmdunset</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/Admin.md#command-metadata-list">Command metadata list</a></li>
 </ul>
 </li>
 <li><a href="/pragma-/pbot/blob/master/doc/Admin.md#miscellaneous-commands">Miscellaneous commands</a>
@@ -147,26 +166,13 @@
 <li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#factoids">Factoids</a>
 <ul>
 <li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#about">About</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#channel-namespaces">Channel namespaces</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#special-commands">Special commands</a>
 <ul>
 <li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#say">/say</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#me">/me</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#call">/call</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#msg">/msg</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#code">/code</a>
-<ul>
-<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#supported-languages">Supported languages</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#special-variables">Special variables</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#testargs-example">testargs example</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#setting-a-usage-message">Setting a usage message</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#pollvote-example">poll/vote example</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#spongebob-mock-meme-example">SpongeBob Mock meme example</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#using-command-piping">Using command-piping</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#improving-spongebob-mock-meme">Improving SpongeBob Mock meme</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#formatting-and-editing-lengthy-code-factoids">Formatting and editing lengthy Code Factoids</a></li>
-</ul>
-</li>
+<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#code">/code</a></li>
 </ul>
 </li>
 <li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#special-variables-1">Special variables</a>
@@ -188,36 +194,25 @@
 </li>
 <li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#action_with_args">action_with_args</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#add_nick">add_nick</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#adding-a-factoid">Adding a factoid</a>
+<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#channel-namespaces">Channel namespaces</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#addingremoving-factoids">Adding/removing factoids</a>
 <ul>
 <li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#factadd">factadd</a></li>
-</ul>
-</li>
-<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#viewingtriggering-a-factoid">Viewing/triggering a factoid</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#viewingtriggering-another-channels-factoid">Viewing/triggering another channel's factoid</a>
-<ul>
-<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#fact">fact</a></li>
-</ul>
-</li>
-<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#deleting-a-factoid">Deleting a factoid</a>
-<ul>
 <li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#factrem">factrem</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#forget">forget</a></li>
-</ul>
-</li>
-<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#aliasing-a-factoid">Aliasing a factoid</a>
-<ul>
 <li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#factalias">factalias</a></li>
 </ul>
 </li>
-<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#movingrenaming-a-factoid">Moving/renaming a factoid</a>
+<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#displaying-factoids">Displaying factoids</a>
 <ul>
-<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#factmove">factmove</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#fact">fact</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#factshow">factshow</a></li>
 </ul>
 </li>
-<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#changing-a-factoid">Changing a factoid</a>
+<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#editing-factoids">Editing factoids</a>
 <ul>
 <li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#factchange">factchange</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#factmove">factmove</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#factundo">factundo</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#factredo">factredo</a></li>
 </ul>
@@ -229,17 +224,12 @@
 <li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#factoid-metadata-list">Factoid Metadata List</a></li>
 </ul>
 </li>
-<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#finding-a-factoid">Finding a factoid</a>
+<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#information-about-factoids">Information about factoids</a>
 <ul>
 <li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#factfind">factfind</a></li>
-</ul>
-</li>
-<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#information-about-a-factoid">Information about a factoid</a>
-<ul>
 <li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#factinfo">factinfo</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#factshow">factshow</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#factset-1">factset</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#factlog">factlog</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#factset-1">factset</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#count">count</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#histogram">histogram</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Factoids.md#top20">top20</a></li>
@@ -291,71 +281,14 @@
 <li><a href="/pragma-/pbot/blob/master/doc/Modules.md#creating-modules">Creating modules</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Modules.md#documentation-for-built-in-modules">Documentation for built-in modules</a>
 <ul>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#cc">cc</a>
-<ul>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#usage">Usage</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#supported-languages">Supported Languages</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#default-language">Default Language</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#disallowed-system-calls">Disallowed system calls</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#program-termination-with-no-output">Program termination with no output</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#abnormal-program-termination">Abnormal program termination</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#c-and-c-functionality">C and C++ Functionality</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#using-the-preprocessor">Using the preprocessor</a>
-<ul>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#default-includes">Default #includes</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#using-include">Using #include</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#using-define">Using #define</a></li>
-</ul>
-</li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#main-function-unnecessary">main() Function Unnecessary</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#embedding-newlines">Embedding Newlines</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#printing-in-binarybase2">Printing in binary/base2</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#using-the-gdb-debugger">Using the GDB debugger</a>
-<ul>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#print">print</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#ptype">ptype</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#watch">watch</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#trace">trace</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#gdb">gdb</a></li>
-</ul>
-</li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#interactive-editing">Interactive Editing</a>
-<ul>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#copy">copy</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#show">show</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#diff">diff</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#paste">paste</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#run">run</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#undo">undo</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#s">s//</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#replace">replace</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#prepend">prepend</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#append">append</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#remove">remove</a></li>
-</ul>
-</li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#some-examples">Some Examples</a></li>
-</ul>
-</li>
+<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#cc">cc</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Modules.md#english">english</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Modules.md#expand">expand</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Modules.md#prec">prec</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Modules.md#paren">paren</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Modules.md#faq">faq</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Modules.md#cfact">cfact</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#cjeopardy">cjeopardy</a>
-<ul>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#hint">hint</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#what">what</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#w">w</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#filter">filter</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#score">score</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#rank">rank</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#reset">reset</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#qstats">qstats</a></li>
-<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#qshow">qshow</a></li>
-</ul>
-</li>
+<li><a href="/pragma-/pbot/blob/master/doc/Modules.md#cjeopardy">cjeopardy</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Modules.md#c99std">c99std</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Modules.md#c11std">c11std</a></li>
 <li><a href="/pragma-/pbot/blob/master/doc/Modules.md#man">man</a></li>
@@ -430,3 +363,18 @@
 </ul>
 </li>
 </ul>
+
+
+<ul>
+<li><a href="/pragma-/pbot/blob/master/doc/FAQ.md#frequently-asked-questions">Frequently Asked Questions</a>
+<ul>
+<li><a href="/pragma-/pbot/blob/master/doc/FAQ.md#how-do-i-change-my-password">How do I change my password?</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/FAQ.md#how-do-i-make-pbot-remember-my-date-timezone">How do I make PBot remember my <code>date</code> timezone?</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/FAQ.md#how-do-i-make-pbot-remember-my-weather-location">How do I make PBot remember my <code>weather</code> location?</a></li>
+<li><a href="/pragma-/pbot/blob/master/doc/FAQ.md#how-do-i-change-the-bot-trigger">How do I change the bot trigger?</a></li>
+</ul>
+</li>
+</ul>
+
+</article>
+  </div>
