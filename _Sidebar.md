@@ -18,7 +18,7 @@
 <li><a href="https://github.com/pragma-/pbot#virtual-machine">Virtual machine</a></li>
 <li><a href="https://github.com/pragma-/pbot#useful-irc-command-improvements">Useful IRC command improvements</a></li>
 <li><a href="https://github.com/pragma-/pbot#channel-management">Channel management</a></li>
-<li><a href="https://github.com/pragma-/pbot#admin-management">Admin management</a></li>
+<li><a href="https://github.com/pragma-/pbot#user-management">User management</a></li>
 <li><a href="https://github.com/pragma-/pbot#easy-configuration">Easy configuration</a></li>
 </ul>
 </li>
